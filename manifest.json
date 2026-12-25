@@ -1,0 +1,1260 @@
+{
+  "volume": {
+    "number": 38,
+    "repo": "engineering-mysteries-archive-38",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-38.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-Archive-38.zip",
+    "zip_sha256": "6c268e653d1d5ae4f74a362d94ec94d1aad48326ca40633ed0fd19c758189b76",
+    "zip_bytes": 401455267,
+    "source_bytes": 401361811,
+    "release_bytes": 794566856,
+    "files": 96,
+    "episodes": [
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388
+    ]
+  },
+  "episodes": [
+    {
+      "number": 371,
+      "title": "Why a Soap Dispenser Gives You One Controlled Dose",
+      "description": "Why a Soap Dispenser Gives You One Controlled Dose. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10344372,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Captions.srt",
+          "role": "captions",
+          "size": 2022,
+          "sha256": "099323ba01db832db948c0dc30d25f922eafab06bd55cffe39c00d39fed67ffe",
+          "episode": 371,
+          "zip_path": "371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Captions.srt",
+          "url": "media/371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Credits.txt",
+          "role": "credits",
+          "size": 1355,
+          "sha256": "131bef98706be47a53f11ba39156db4ba9379e63345d0f3779b829f260b2422a",
+          "episode": 371,
+          "zip_path": "371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Credits.txt",
+          "url": "media/371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 262633,
+          "sha256": "1a1063be832f67ab767ccba1884404211ecc614a28e37836ee183e9036a3cbff",
+          "episode": 371,
+          "zip_path": "371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Thumbnail.jpg",
+          "url": "media/371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-YouTube.txt",
+          "role": "youtube",
+          "size": 1596,
+          "sha256": "e28553010c662c7ade25a9de9375a0d039e3c28df6c6f5abc9065d1146a6f990",
+          "episode": 371,
+          "zip_path": "371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-YouTube.txt",
+          "url": "media/371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose.mp4",
+          "role": "video",
+          "size": 10076766,
+          "sha256": "c2785116029d09049357c6514504b6afce15253af55e0475d09a3c95f914ff77",
+          "episode": 371,
+          "zip_path": "371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose.mp4",
+      "sha256": "c2785116029d09049357c6514504b6afce15253af55e0475d09a3c95f914ff77",
+      "bytes": 10076766,
+      "thumbnail": "media/371/Engineering-Mysteries-371-Why-a-Soap-Dispenser-Gives-You-One-Controlled-Dose-Thumbnail.jpg"
+    },
+    {
+      "number": 372,
+      "title": "How Blackboard Chalk Sticks Are Made",
+      "description": "How Blackboard Chalk Sticks Are Made. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14599470,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Captions.srt",
+          "role": "captions",
+          "size": 2045,
+          "sha256": "c05dd3e36fde028195bf9ecfdb9f0db83756e0c7ef4611abc965752eabcc971d",
+          "episode": 372,
+          "zip_path": "372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Captions.srt",
+          "url": "media/372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Credits.txt",
+          "role": "credits",
+          "size": 2361,
+          "sha256": "0a6c89a4bdad7782e7cc4114e867cefa6a48aa2824313e63b2bcea3d71054f78",
+          "episode": 372,
+          "zip_path": "372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Credits.txt",
+          "url": "media/372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 348815,
+          "sha256": "844b5a7943f2352efbc92a3b14a69d59f0031a289523f48e62079f6903b3dc6f",
+          "episode": 372,
+          "zip_path": "372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Thumbnail.jpg",
+          "url": "media/372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-YouTube.txt",
+          "role": "youtube",
+          "size": 2574,
+          "sha256": "c16bd3d9356799706d9bc4945f6fe831f06378a15e0f5581ac5c67ca26409377",
+          "episode": 372,
+          "zip_path": "372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-YouTube.txt",
+          "url": "media/372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made.mp4",
+          "role": "video",
+          "size": 14243675,
+          "sha256": "5bb36fd1074cee0bc84c9cc20b77cd4efb280cb3f3292f18086fa678ec08f9d1",
+          "episode": 372,
+          "zip_path": "372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made.mp4",
+      "sha256": "5bb36fd1074cee0bc84c9cc20b77cd4efb280cb3f3292f18086fa678ec08f9d1",
+      "bytes": 14243675,
+      "thumbnail": "media/372/Engineering-Mysteries-372-How-Blackboard-Chalk-Sticks-Are-Made-Thumbnail.jpg"
+    },
+    {
+      "number": 373,
+      "title": "How Pineapple Leaves Become Beautiful Textile Fabric",
+      "description": "How Pineapple Leaves Become Beautiful Textile Fabric. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14626373,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Captions.srt",
+          "role": "captions",
+          "size": 2114,
+          "sha256": "03f176074dc6b698040c6f304c4ce8ae3642c59a475d9be61793f40578f8c8de",
+          "episode": 373,
+          "zip_path": "373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Captions.srt",
+          "url": "media/373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Credits.txt",
+          "role": "credits",
+          "size": 2578,
+          "sha256": "ddab787bb496ff2eeb7629f9aa2cda42b11431e5c04cb94c75ed8f2d9e949a95",
+          "episode": 373,
+          "zip_path": "373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Credits.txt",
+          "url": "media/373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 490825,
+          "sha256": "a46c726c0581b03f6392cdf73082dcc7879b9e16e5da57c0d274b5035eb13c1a",
+          "episode": 373,
+          "zip_path": "373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Thumbnail.jpg",
+          "url": "media/373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-YouTube.txt",
+          "role": "youtube",
+          "size": 2823,
+          "sha256": "484795e25b5bac1bebb7e55351a14ed845055c5c1ae9f948f72252fcb02cfd0f",
+          "episode": 373,
+          "zip_path": "373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-YouTube.txt",
+          "url": "media/373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric.mp4",
+          "role": "video",
+          "size": 14128033,
+          "sha256": "0c82fd63911d95bf3b75cb30493610779e770f21002d0c19a9aa5acf74315f41",
+          "episode": 373,
+          "zip_path": "373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric.mp4",
+      "sha256": "0c82fd63911d95bf3b75cb30493610779e770f21002d0c19a9aa5acf74315f41",
+      "bytes": 14128033,
+      "thumbnail": "media/373/Engineering-Mysteries-373-How-Pineapple-Leaves-Become-Beautiful-Textile-Fabric-Thumbnail.jpg"
+    },
+    {
+      "number": 374,
+      "title": "Why Railway Platform Doors Must Line Up With Train Doors",
+      "description": "Why Railway Platform Doors Must Line Up With Train Doors. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12988473,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Captions.srt",
+          "role": "captions",
+          "size": 2153,
+          "sha256": "60f64e4153e7216c69e35758086e972e48fd59411d86e6229e8a85bf62964ca5",
+          "episode": 374,
+          "zip_path": "374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Captions.srt",
+          "url": "media/374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Credits.txt",
+          "role": "credits",
+          "size": 1899,
+          "sha256": "86b0a5d46aef9ddd9bb2fa42bb0c5bb4b52c6c611165107100b77d35565f20a7",
+          "episode": 374,
+          "zip_path": "374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Credits.txt",
+          "url": "media/374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 384572,
+          "sha256": "2b670644a343f030c3eb63a38e9a8b863c029a88fa31ba9f6fe0267b33e1eca6",
+          "episode": 374,
+          "zip_path": "374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Thumbnail.jpg",
+          "url": "media/374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-YouTube.txt",
+          "role": "youtube",
+          "size": 2152,
+          "sha256": "0799c6f1f58f76f982427e040c3704b1c44f630a893e5423cfe65c830d69f2a0",
+          "episode": 374,
+          "zip_path": "374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-YouTube.txt",
+          "url": "media/374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors.mp4",
+          "role": "video",
+          "size": 12597697,
+          "sha256": "b03dbd6ce16e01eec3d05527c09cc918cd6ef6d073cc694b2925e54e41dc73f2",
+          "episode": 374,
+          "zip_path": "374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors.mp4",
+      "sha256": "b03dbd6ce16e01eec3d05527c09cc918cd6ef6d073cc694b2925e54e41dc73f2",
+      "bytes": 12597697,
+      "thumbnail": "media/374/Engineering-Mysteries-374-Why-Railway-Platform-Doors-Must-Line-Up-With-Train-Doors-Thumbnail.jpg"
+    },
+    {
+      "number": 375,
+      "title": "China: How Aizhai Bridge Carried Its Own Deck Across a Gorge",
+      "description": "China’s Aizhai Bridge used a rail-cable shifting system for transporting and hoisting steel truss sections high over a steep canyon. Actual bridge photographs and original simplified diagrams explain the system.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10826307,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Captions.srt",
+          "role": "captions",
+          "size": 3441,
+          "sha256": "01e246087faecc248d745502a4dad979038eedfacc1c02328665077c0ede856f",
+          "episode": 375,
+          "zip_path": "375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Captions.srt",
+          "url": "media/375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Credits.txt",
+          "role": "credits",
+          "size": 1607,
+          "sha256": "dcb6988d412ff88039ef89975bd11bbff555a4614fbdb4d99d7d0c297e093b6a",
+          "episode": 375,
+          "zip_path": "375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Credits.txt",
+          "url": "media/375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 509437,
+          "sha256": "31c2bda153d1d4e12c625bb2a2c79e004f34a1efe0b88198d4c9512d34780444",
+          "episode": 375,
+          "zip_path": "375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Thumbnail.jpg",
+          "url": "media/375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-YouTube.txt",
+          "role": "youtube",
+          "size": 1939,
+          "sha256": "ea8aa0eb3bf0979598cab7df2c5d95473d7dfc3ec9f0763f13a7941e13b2c736",
+          "episode": 375,
+          "zip_path": "375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-YouTube.txt",
+          "url": "media/375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck.mp4",
+          "role": "video",
+          "size": 10309883,
+          "sha256": "3c029cdc177145f93e34fd46401a26e47f8572c2807a729445dfc25c208ee7f8",
+          "episode": 375,
+          "zip_path": "375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck.mp4",
+      "sha256": "3c029cdc177145f93e34fd46401a26e47f8572c2807a729445dfc25c208ee7f8",
+      "bytes": 10309883,
+      "thumbnail": "media/375/Engineering-Mysteries-375-China-How-Aizhai-Bridge-Carried-Its-Own-Deck-Thumbnail.jpg"
+    },
+    {
+      "number": 376,
+      "title": "Why Medicine Bottles Use Child-Resistant Caps",
+      "description": "An engineering explanation of child-resistant packaging, adult usability and responsible storage. Real product packaging and a tamper-evident seal are shown, with conceptual diagrams; no bypass or opening demonstrations.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8265471,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Captions.srt",
+          "role": "captions",
+          "size": 3460,
+          "sha256": "7a03b0071fa56ec6f2cbeb037350578c6661c74a61eadb7b435fcfe211d278ce",
+          "episode": 376,
+          "zip_path": "376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Captions.srt",
+          "url": "media/376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Credits.txt",
+          "role": "credits",
+          "size": 1358,
+          "sha256": "a9f44083eedb54303f19411ba493e3d5828edb4da8f942eafa7893afc48382b5",
+          "episode": 376,
+          "zip_path": "376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Credits.txt",
+          "url": "media/376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 358708,
+          "sha256": "ac96e6950fe9df4a96c71346bdf8b2b00bd213940ff63e56474b285b328b7d34",
+          "episode": 376,
+          "zip_path": "376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Thumbnail.jpg",
+          "url": "media/376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-YouTube.txt",
+          "role": "youtube",
+          "size": 1682,
+          "sha256": "9052451849c4a62d5d5ae3bc99725ef913bedce99424e6bf5d9b4bfd6c576780",
+          "episode": 376,
+          "zip_path": "376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-YouTube.txt",
+          "url": "media/376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps.mp4",
+          "role": "video",
+          "size": 7900263,
+          "sha256": "a38d116af0bb53f9c36feff49384f566af4ddcc6617a993bd768a9c951903e65",
+          "episode": 376,
+          "zip_path": "376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps.mp4",
+      "sha256": "a38d116af0bb53f9c36feff49384f566af4ddcc6617a993bd768a9c951903e65",
+      "bytes": 7900263,
+      "thumbnail": "media/376/Engineering-Mysteries-376-Why-Medicine-Bottles-Use-Child-Resistant-Caps-Thumbnail.jpg"
+    },
+    {
+      "number": 377,
+      "title": "How Steel Wire Becomes Soft-Looking Steel Wool",
+      "description": "From wire to flexible metal strands: how industrial wire shaving produces steel wool in different forms and grades. Actual ordinary steel wool and an example stainless steel wire spool are shown with labelled diagrams; ordinary steel-wool photographs are not claimed to show stainless grades.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11988420,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Captions.srt",
+          "role": "captions",
+          "size": 3387,
+          "sha256": "33e56ae5e086f76164cecf5b1013b708cd0d327f4fb05764258acd70f48205c9",
+          "episode": 377,
+          "zip_path": "377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Captions.srt",
+          "url": "media/377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Credits.txt",
+          "role": "credits",
+          "size": 1201,
+          "sha256": "44ba34367f163f15c03d114b34b5f2fb09bdeb0c7fae4f1fbb469a2f4146ffbf",
+          "episode": 377,
+          "zip_path": "377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Credits.txt",
+          "url": "media/377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 413639,
+          "sha256": "a57afa0c260fe43ef886ae288a1f4c98845d7b3d195d808e8c9f189f8f943cd9",
+          "episode": 377,
+          "zip_path": "377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Thumbnail.jpg",
+          "url": "media/377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-YouTube.txt",
+          "role": "youtube",
+          "size": 1598,
+          "sha256": "55006bdd4a017ff5602f8875399b7aa1a2fffac8be173c6fb75fde76e7d6f122",
+          "episode": 377,
+          "zip_path": "377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-YouTube.txt",
+          "url": "media/377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool.mp4",
+          "role": "video",
+          "size": 11568595,
+          "sha256": "f8f9eaff5fd59b68102101a4aa38e3830a3e84963b246a7b31ec61d13ed403db",
+          "episode": 377,
+          "zip_path": "377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool.mp4",
+      "sha256": "f8f9eaff5fd59b68102101a4aa38e3830a3e84963b246a7b31ec61d13ed403db",
+      "bytes": 11568595,
+      "thumbnail": "media/377/Engineering-Mysteries-377-How-Steel-Wire-Becomes-Steel-Wool-Thumbnail.jpg"
+    },
+    {
+      "number": 378,
+      "title": "How Banana Stems Become Fibre, Rope and Paper",
+      "description": "The banana pseudostem is a source of natural fibres for ropes, paper and craft. Real photographs from Kenya, Rwanda, Colombia, Brazil and Uganda accompany original conceptual diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15398272,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Captions.srt",
+          "role": "captions",
+          "size": 3403,
+          "sha256": "6d044159fb05a6f4be420d1177aa21f1595fe281989abc8d2b28517f15ec10d8",
+          "episode": 378,
+          "zip_path": "378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Captions.srt",
+          "url": "media/378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Credits.txt",
+          "role": "credits",
+          "size": 2194,
+          "sha256": "e64909fcc1e82b41ee239d3de8980661342457f66fff5f8ed86b276ad2bfd9bd",
+          "episode": 378,
+          "zip_path": "378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Credits.txt",
+          "url": "media/378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 596607,
+          "sha256": "90059240e122dea2c4f6954c09b9fb83216b2ad8b81ea2feda675a3c00e09944",
+          "episode": 378,
+          "zip_path": "378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Thumbnail.jpg",
+          "url": "media/378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-YouTube.txt",
+          "role": "youtube",
+          "size": 2482,
+          "sha256": "04325cd4f63b3d71f56cc6eeb1a7c45d89b538983b7ca2185d479b4d35fcdabb",
+          "episode": 378,
+          "zip_path": "378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-YouTube.txt",
+          "url": "media/378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper.mp4",
+          "role": "video",
+          "size": 14793586,
+          "sha256": "4487941cca91c0c5d049d020effa5483fbe6ed1493a58700cb1a487b9162da45",
+          "episode": 378,
+          "zip_path": "378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper.mp4",
+      "sha256": "4487941cca91c0c5d049d020effa5483fbe6ed1493a58700cb1a487b9162da45",
+      "bytes": 14793586,
+      "thumbnail": "media/378/Engineering-Mysteries-378-How-Banana-Stems-Become-Fibre-Rope-and-Paper-Thumbnail.jpg"
+    },
+    {
+      "number": 379,
+      "title": "Why Slowing a Metro Train Can Make Electricity",
+      "description": "Why Slowing a Metro Train Can Make Electricity — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 38006315,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-379-Captions.srt",
+          "role": "captions",
+          "size": 2754,
+          "sha256": "435f781329be71f48d1f1e868989172d52ad394f58c80df7d5f983670b2360dc",
+          "episode": 379,
+          "zip_path": "379/Engineering-Mysteries-379-Captions.srt",
+          "url": "media/379/Engineering-Mysteries-379-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-379-Credits.txt",
+          "role": "credits",
+          "size": 3781,
+          "sha256": "29b5a30543d53204692c295547b64f3c033b0e8fcc97ad7d7d94b7c458ad42b1",
+          "episode": 379,
+          "zip_path": "379/Engineering-Mysteries-379-Credits.txt",
+          "url": "media/379/Engineering-Mysteries-379-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-379-Narration.txt",
+          "role": "narration",
+          "size": 1655,
+          "sha256": "a0d2512785bddf326d923da2a95eb27d7366732df41d22c565570a14483d3108",
+          "episode": 379,
+          "zip_path": "379/Engineering-Mysteries-379-Narration.txt",
+          "url": "media/379/Engineering-Mysteries-379-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-379-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 572162,
+          "sha256": "ce08311e203d872de5cf851fbd8fd053470cba0047f518216920a9ee7de0b4ee",
+          "episode": 379,
+          "zip_path": "379/Engineering-Mysteries-379-Thumbnail.jpg",
+          "url": "media/379/Engineering-Mysteries-379-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-379-Why-Metro-Trains-Recover-Braking-Energy.mp4",
+          "role": "video",
+          "size": 37422323,
+          "sha256": "7b3e5c813c2f055b0af99190b46de9c5b99e4cd9a31a3e864fbaa977d63e0611",
+          "episode": 379,
+          "zip_path": "379/Engineering-Mysteries-379-Why-Metro-Trains-Recover-Braking-Energy.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-379-Why-Metro-Trains-Recover-Braking-Energy.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-379-YouTube.txt",
+          "role": "youtube",
+          "size": 3640,
+          "sha256": "6ee7c13c14327e2cbaacdd31fc7e1f378d4aafdf34b60cc40fca9ae614f32ecb",
+          "episode": 379,
+          "zip_path": "379/Engineering-Mysteries-379-YouTube.txt",
+          "url": "media/379/Engineering-Mysteries-379-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-379-Why-Metro-Trains-Recover-Braking-Energy.mp4",
+      "sha256": "7b3e5c813c2f055b0af99190b46de9c5b99e4cd9a31a3e864fbaa977d63e0611",
+      "bytes": 37422323,
+      "thumbnail": "media/379/Engineering-Mysteries-379-Thumbnail.jpg"
+    },
+    {
+      "number": 380,
+      "title": "China: Why Hainan Built a High-Speed Railway Around an Island",
+      "description": "China: Why Hainan Built a High-Speed Railway Around an Island — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 29051971,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-380-Captions.srt",
+          "role": "captions",
+          "size": 2790,
+          "sha256": "04b3b21ae0c84af54bb3a8e8020e7e249b7cd87173dd7649fedd0f6d87b2a18d",
+          "episode": 380,
+          "zip_path": "380/Engineering-Mysteries-380-Captions.srt",
+          "url": "media/380/Engineering-Mysteries-380-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-380-China-Hainan-High-Speed-Railway-Loop.mp4",
+          "role": "video",
+          "size": 28462592,
+          "sha256": "4a93a61944e4189451144349280027ded42c173a39aa385c632319e69197da7a",
+          "episode": 380,
+          "zip_path": "380/Engineering-Mysteries-380-China-Hainan-High-Speed-Railway-Loop.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-380-China-Hainan-High-Speed-Railway-Loop.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-380-Credits.txt",
+          "role": "credits",
+          "size": 3432,
+          "sha256": "a729d6e4fd07af2568ebb03db3431d5f109d8873ad5f91693a83e1df58849377",
+          "episode": 380,
+          "zip_path": "380/Engineering-Mysteries-380-Credits.txt",
+          "url": "media/380/Engineering-Mysteries-380-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-380-Narration.txt",
+          "role": "narration",
+          "size": 1691,
+          "sha256": "7f9201ee0e552b89ed5415500e9c1d1fb7c89f61ed335d7623944867be93d726",
+          "episode": 380,
+          "zip_path": "380/Engineering-Mysteries-380-Narration.txt",
+          "url": "media/380/Engineering-Mysteries-380-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-380-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 578159,
+          "sha256": "b643ca4864ca95ea290d4acbc747cf52b397c0c09c30dc3e91903f83a5a56837",
+          "episode": 380,
+          "zip_path": "380/Engineering-Mysteries-380-Thumbnail.jpg",
+          "url": "media/380/Engineering-Mysteries-380-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-380-YouTube.txt",
+          "role": "youtube",
+          "size": 3307,
+          "sha256": "bdf7940f49d3e9304cd51dc110ca00c041c958319d329df4ae4fa13f3efab695",
+          "episode": 380,
+          "zip_path": "380/Engineering-Mysteries-380-YouTube.txt",
+          "url": "media/380/Engineering-Mysteries-380-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-380-China-Hainan-High-Speed-Railway-Loop.mp4",
+      "sha256": "4a93a61944e4189451144349280027ded42c173a39aa385c632319e69197da7a",
+      "bytes": 28462592,
+      "thumbnail": "media/380/Engineering-Mysteries-380-Thumbnail.jpg"
+    },
+    {
+      "number": 381,
+      "title": "Why a Door Closer Shuts Slowly Without Slamming",
+      "description": "Why a Door Closer Shuts Slowly Without Slamming — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13836349,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-381-Captions.srt",
+          "role": "captions",
+          "size": 2509,
+          "sha256": "cf50283112244ec064aee9e278174acc4327b238eddd4026f3d0a10e77000e44",
+          "episode": 381,
+          "zip_path": "381/Engineering-Mysteries-381-Captions.srt",
+          "url": "media/381/Engineering-Mysteries-381-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-381-Credits.txt",
+          "role": "credits",
+          "size": 2271,
+          "sha256": "b0af73cd0d84e591561eedce37d6dd166077896ae09b06f656d43369b3a06717",
+          "episode": 381,
+          "zip_path": "381/Engineering-Mysteries-381-Credits.txt",
+          "url": "media/381/Engineering-Mysteries-381-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-381-Narration.txt",
+          "role": "narration",
+          "size": 1512,
+          "sha256": "fcfaa5434c120987b8ef35d2f2578ffb3562247f86d1dc218d7af0319859c16e",
+          "episode": 381,
+          "zip_path": "381/Engineering-Mysteries-381-Narration.txt",
+          "url": "media/381/Engineering-Mysteries-381-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-381-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 399401,
+          "sha256": "8c602e1f025701d385591ac1381e1fc892011fe210e5a9c8cfb61a259e481a90",
+          "episode": 381,
+          "zip_path": "381/Engineering-Mysteries-381-Thumbnail.jpg",
+          "url": "media/381/Engineering-Mysteries-381-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-381-Why-Hydraulic-Door-Closers-Control-Motion.mp4",
+          "role": "video",
+          "size": 13428525,
+          "sha256": "e79d662340d857c52c4a52d562c2c9a0371ef47a0915c47b44ad585466ea51e8",
+          "episode": 381,
+          "zip_path": "381/Engineering-Mysteries-381-Why-Hydraulic-Door-Closers-Control-Motion.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-381-Why-Hydraulic-Door-Closers-Control-Motion.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-381-YouTube.txt",
+          "role": "youtube",
+          "size": 2131,
+          "sha256": "ba005c61e328b7b34e45e90ae2752f50023e9bf202f14e2b756d75eaf9e8dd82",
+          "episode": 381,
+          "zip_path": "381/Engineering-Mysteries-381-YouTube.txt",
+          "url": "media/381/Engineering-Mysteries-381-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-381-Why-Hydraulic-Door-Closers-Control-Motion.mp4",
+      "sha256": "e79d662340d857c52c4a52d562c2c9a0371ef47a0915c47b44ad585466ea51e8",
+      "bytes": 13428525,
+      "thumbnail": "media/381/Engineering-Mysteries-381-Thumbnail.jpg"
+    },
+    {
+      "number": 382,
+      "title": "How Metal Snap Fasteners Are Made and Why They Click",
+      "description": "How Metal Snap Fasteners Are Made and Why They Click — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 27396883,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-382-Captions.srt",
+          "role": "captions",
+          "size": 2597,
+          "sha256": "e3e61030c46b31814fcd34be8a5768a1e4ffaca56adc3eca1923f233105b42e3",
+          "episode": 382,
+          "zip_path": "382/Engineering-Mysteries-382-Captions.srt",
+          "url": "media/382/Engineering-Mysteries-382-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-382-Credits.txt",
+          "role": "credits",
+          "size": 2942,
+          "sha256": "078c866e053c55e0a382b1e8809e6a736f149b6a055abda24775d86da5814a76",
+          "episode": 382,
+          "zip_path": "382/Engineering-Mysteries-382-Credits.txt",
+          "url": "media/382/Engineering-Mysteries-382-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-382-How-Metal-Snap-Fasteners-Are-Made.mp4",
+          "role": "video",
+          "size": 26985379,
+          "sha256": "3d8b78e0db10cdb6af7c0ca0115a11022cd7f7e428f456ae00d4fd81af820a78",
+          "episode": 382,
+          "zip_path": "382/Engineering-Mysteries-382-How-Metal-Snap-Fasteners-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-382-How-Metal-Snap-Fasteners-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-382-Narration.txt",
+          "role": "narration",
+          "size": 1600,
+          "sha256": "243c3571b258d01bfe711deb5f660f1cac0651658fb65434694d00ccf01e20a1",
+          "episode": 382,
+          "zip_path": "382/Engineering-Mysteries-382-Narration.txt",
+          "url": "media/382/Engineering-Mysteries-382-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-382-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 401660,
+          "sha256": "58ca89bd04d525837d5aea3be5c6835a15f80742f8413cc6de04325fb955eb2d",
+          "episode": 382,
+          "zip_path": "382/Engineering-Mysteries-382-Thumbnail.jpg",
+          "url": "media/382/Engineering-Mysteries-382-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-382-YouTube.txt",
+          "role": "youtube",
+          "size": 2705,
+          "sha256": "f401877cedafaefc8ec1e90713beaae9aecb6320625db096ed0404ee5d7e554f",
+          "episode": 382,
+          "zip_path": "382/Engineering-Mysteries-382-YouTube.txt",
+          "url": "media/382/Engineering-Mysteries-382-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-382-How-Metal-Snap-Fasteners-Are-Made.mp4",
+      "sha256": "3d8b78e0db10cdb6af7c0ca0115a11022cd7f7e428f456ae00d4fd81af820a78",
+      "bytes": 26985379,
+      "thumbnail": "media/382/Engineering-Mysteries-382-Thumbnail.jpg"
+    },
+    {
+      "number": 383,
+      "title": "Why the Kapok Tree Makes Hollow Floating Fibres",
+      "description": "Actual Ceiba pentandra pods and fibre photographs, with original diagrams illustrating hollow fibres and buoyancy.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33752298,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-383-Captions.srt",
+          "role": "captions",
+          "size": 2564,
+          "sha256": "17eb278e083f15be834630dd5beb47f3826dc45f8da39cb7fb25741c59d51142",
+          "episode": 383,
+          "zip_path": "383/Engineering-Mysteries-383-Captions.srt",
+          "url": "media/383/Engineering-Mysteries-383-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-383-Credits.txt",
+          "role": "credits",
+          "size": 1922,
+          "sha256": "94028e1598feeb322eee9995f7dc0eff062f9b58e059a43ce98b1eab61dc23ad",
+          "episode": 383,
+          "zip_path": "383/Engineering-Mysteries-383-Credits.txt",
+          "url": "media/383/Engineering-Mysteries-383-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-383-Kapok-Tree-Hollow-Fibre.mp4",
+          "role": "video",
+          "size": 33386096,
+          "sha256": "cee5c79dde8b91938824f652a72f0a949a71b476a18661a6e1dcb4415374fac7",
+          "episode": 383,
+          "zip_path": "383/Engineering-Mysteries-383-Kapok-Tree-Hollow-Fibre.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-383-Kapok-Tree-Hollow-Fibre.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-383-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 359535,
+          "sha256": "281f309eb33ff94a9499b816ca22c2d1d146f148c483217298af3bb374961de7",
+          "episode": 383,
+          "zip_path": "383/Engineering-Mysteries-383-Thumbnail.jpg",
+          "url": "media/383/Engineering-Mysteries-383-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-383-YouTube.txt",
+          "role": "youtube",
+          "size": 2181,
+          "sha256": "efb5b0ea48ccf391a29febee7fbd97adbd89daf3c63dc081c450399a03d116c3",
+          "episode": 383,
+          "zip_path": "383/Engineering-Mysteries-383-YouTube.txt",
+          "url": "media/383/Engineering-Mysteries-383-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-383-Kapok-Tree-Hollow-Fibre.mp4",
+      "sha256": "cee5c79dde8b91938824f652a72f0a949a71b476a18661a6e1dcb4415374fac7",
+      "bytes": 33386096,
+      "thumbnail": "media/383/Engineering-Mysteries-383-Thumbnail.jpg"
+    },
+    {
+      "number": 384,
+      "title": "How Railway Bogies Carry Trains Around Curves",
+      "description": "Real railway bogie and curved railway photographs explain how short wheeled frames support long carriages.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 30976226,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-384-Captions.srt",
+          "role": "captions",
+          "size": 2587,
+          "sha256": "d56d8ee52b20f8774137263da8b000bf3abec11d85f1aad6f940f32f4b323988",
+          "episode": 384,
+          "zip_path": "384/Engineering-Mysteries-384-Captions.srt",
+          "url": "media/384/Engineering-Mysteries-384-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-384-Credits.txt",
+          "role": "credits",
+          "size": 2057,
+          "sha256": "28afea8aeeeec4473ecbdfc9a6118c70e71974efead71f3c49b17d85be1474f9",
+          "episode": 384,
+          "zip_path": "384/Engineering-Mysteries-384-Credits.txt",
+          "url": "media/384/Engineering-Mysteries-384-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-384-Railway-Bogies-Bends.mp4",
+          "role": "video",
+          "size": 30378277,
+          "sha256": "91ff95b26a0fa96ed712d0086a733325579debcba34b360b10b2fa5ece1f0830",
+          "episode": 384,
+          "zip_path": "384/Engineering-Mysteries-384-Railway-Bogies-Bends.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-384-Railway-Bogies-Bends.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-384-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 590999,
+          "sha256": "1027fc9b1f7c96a2e6c44e3401178570081bcb4ab9a55001fdd9948b4e726066",
+          "episode": 384,
+          "zip_path": "384/Engineering-Mysteries-384-Thumbnail.jpg",
+          "url": "media/384/Engineering-Mysteries-384-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-384-YouTube.txt",
+          "role": "youtube",
+          "size": 2306,
+          "sha256": "09803616bd120e23f5cc677511102db03da4074ea5fb621eeca71c174313e739",
+          "episode": 384,
+          "zip_path": "384/Engineering-Mysteries-384-YouTube.txt",
+          "url": "media/384/Engineering-Mysteries-384-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-384-Railway-Bogies-Bends.mp4",
+      "sha256": "91ff95b26a0fa96ed712d0086a733325579debcba34b360b10b2fa5ece1f0830",
+      "bytes": 30378277,
+      "thumbnail": "media/384/Engineering-Mysteries-384-Thumbnail.jpg"
+    },
+    {
+      "number": 385,
+      "title": "China: The Huge Railway Station Built Under a City",
+      "description": "Authentic Futian station construction-site photograph and modern station photos, with high-level conceptual drawings of the two civil construction methods.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 59111278,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-385-Captions.srt",
+          "role": "captions",
+          "size": 2888,
+          "sha256": "ae90787f1e9b194ba8a628874577477e55c125661c346e9739a7da54aa699587",
+          "episode": 385,
+          "zip_path": "385/Engineering-Mysteries-385-Captions.srt",
+          "url": "media/385/Engineering-Mysteries-385-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-385-China-Futian-Underground-Railway-Station.mp4",
+          "role": "video",
+          "size": 58689978,
+          "sha256": "297e65460c7efdb072b9e16d8c77b46bc0ac089da200350a2373d2b05c5caa16",
+          "episode": 385,
+          "zip_path": "385/Engineering-Mysteries-385-China-Futian-Underground-Railway-Station.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-385-China-Futian-Underground-Railway-Station.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-385-Credits.txt",
+          "role": "credits",
+          "size": 2327,
+          "sha256": "006d07d1a7bd37567507f6b81cf89e95dc35747d6704bc382052588f518b48b9",
+          "episode": 385,
+          "zip_path": "385/Engineering-Mysteries-385-Credits.txt",
+          "url": "media/385/Engineering-Mysteries-385-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-385-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 413455,
+          "sha256": "b7abaaaeaaecde8b349623e6b596a9fc1395209fbf61dae7d34133017c72c00d",
+          "episode": 385,
+          "zip_path": "385/Engineering-Mysteries-385-Thumbnail.jpg",
+          "url": "media/385/Engineering-Mysteries-385-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-385-YouTube.txt",
+          "role": "youtube",
+          "size": 2630,
+          "sha256": "f14ba062e86ffe29b8f502f61b0bbeed29c748709d3371ff93695f90c58ae853",
+          "episode": 385,
+          "zip_path": "385/Engineering-Mysteries-385-YouTube.txt",
+          "url": "media/385/Engineering-Mysteries-385-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-385-China-Futian-Underground-Railway-Station.mp4",
+      "sha256": "297e65460c7efdb072b9e16d8c77b46bc0ac089da200350a2373d2b05c5caa16",
+      "bytes": 58689978,
+      "thumbnail": "media/385/Engineering-Mysteries-385-Thumbnail.jpg"
+    },
+    {
+      "number": 386,
+      "title": "Why Spirit Levels Deliberately Curve Their Vials",
+      "description": "Actual spirit-level and vial photos with original exaggerated-curvature diagrams demonstrating bubble position and sensitivity.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18983093,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-386-Captions.srt",
+          "role": "captions",
+          "size": 2562,
+          "sha256": "1db3760c84cd78365b87061ef2729b0c10778a92f919f5919973faf29a581fc0",
+          "episode": 386,
+          "zip_path": "386/Engineering-Mysteries-386-Captions.srt",
+          "url": "media/386/Engineering-Mysteries-386-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-386-Credits.txt",
+          "role": "credits",
+          "size": 1307,
+          "sha256": "15d299697a68569c5ce355aa0eaa6f2658894ea7d7cb27e70cf69949d3e1e511",
+          "episode": 386,
+          "zip_path": "386/Engineering-Mysteries-386-Credits.txt",
+          "url": "media/386/Engineering-Mysteries-386-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-386-Spirit-Level-Curved-Vial.mp4",
+          "role": "video",
+          "size": 18664572,
+          "sha256": "52cc575c1976533f47953d32d6fee7175f379189217bb0da1a2be75edcf967bd",
+          "episode": 386,
+          "zip_path": "386/Engineering-Mysteries-386-Spirit-Level-Curved-Vial.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-386-Spirit-Level-Curved-Vial.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-386-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 313072,
+          "sha256": "c49655aafc3f1a1dbf8f48c08da0d7a03643af85f38686d625088150c248dcf5",
+          "episode": 386,
+          "zip_path": "386/Engineering-Mysteries-386-Thumbnail.jpg",
+          "url": "media/386/Engineering-Mysteries-386-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-386-YouTube.txt",
+          "role": "youtube",
+          "size": 1580,
+          "sha256": "fecf04b6003b3a45c446faae198e1d5ca940047eef2087222d12fb5f113387b7",
+          "episode": 386,
+          "zip_path": "386/Engineering-Mysteries-386-YouTube.txt",
+          "url": "media/386/Engineering-Mysteries-386-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-386-Spirit-Level-Curved-Vial.mp4",
+      "sha256": "52cc575c1976533f47953d32d6fee7175f379189217bb0da1a2be75edcf967bd",
+      "bytes": 18664572,
+      "thumbnail": "media/386/Engineering-Mysteries-386-Thumbnail.jpg"
+    },
+    {
+      "number": 387,
+      "title": "How a Tree Becomes Thousands of Tiny Toothpicks",
+      "description": "Real documented photographs and clearly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20919722,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-387-Captions.srt",
+          "role": "captions",
+          "size": 3017,
+          "sha256": "9c5713c40676d1684d2c320b0a381fa07362ca33201f73df39a42f650b3e718c",
+          "episode": 387,
+          "zip_path": "387/Engineering-Mysteries-387-Captions.srt",
+          "url": "media/387/Engineering-Mysteries-387-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-387-Credits.txt",
+          "role": "credits",
+          "size": 3661,
+          "sha256": "e6f17d7237a210a74cbbc9d69b3034759541f89865d266c7c4aab382ee7efa77",
+          "episode": 387,
+          "zip_path": "387/Engineering-Mysteries-387-Credits.txt",
+          "url": "media/387/Engineering-Mysteries-387-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-387-How-Wooden-Toothpicks-Are-Made.mp4",
+          "role": "video",
+          "size": 20528644,
+          "sha256": "f63a81fd43605a4d78f9e6429aab333923f61aaf2c0de2e26fe7d8ca9942f163",
+          "episode": 387,
+          "zip_path": "387/Engineering-Mysteries-387-How-Wooden-Toothpicks-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-387-How-Wooden-Toothpicks-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-387-Narration.txt",
+          "role": "narration",
+          "size": 1816,
+          "sha256": "65ac94c5c15b1c3df13c00189e2d9f2ffb520e24b352f939a565f0494a9360cf",
+          "episode": 387,
+          "zip_path": "387/Engineering-Mysteries-387-Narration.txt",
+          "url": "media/387/Engineering-Mysteries-387-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-387-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 379120,
+          "sha256": "08e55fd5b7496391518da8f1978360aa79c3c3c4c80e1ff8d4a61b8a7e420b29",
+          "episode": 387,
+          "zip_path": "387/Engineering-Mysteries-387-Thumbnail.jpg",
+          "url": "media/387/Engineering-Mysteries-387-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-387-YouTube.txt",
+          "role": "youtube",
+          "size": 3464,
+          "sha256": "2fd4b7043f9e8abb4a2d5cdaae870518c6c1994daa43949f44cbada07ca0a45a",
+          "episode": 387,
+          "zip_path": "387/Engineering-Mysteries-387-YouTube.txt",
+          "url": "media/387/Engineering-Mysteries-387-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-387-How-Wooden-Toothpicks-Are-Made.mp4",
+      "sha256": "f63a81fd43605a4d78f9e6429aab333923f61aaf2c0de2e26fe7d8ca9942f163",
+      "bytes": 20528644,
+      "thumbnail": "media/387/Engineering-Mysteries-387-Thumbnail.jpg"
+    },
+    {
+      "number": 388,
+      "title": "How Banana Relatives Become Surprisingly Strong Fibre and Paper",
+      "description": "Real documented photographs and clearly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 30290518,
+      "archive": "engineering-mysteries-archive-38",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-388-Abaca-Banana-Plant-to-Fibre-and-Paper.mp4",
+          "role": "video",
+          "size": 29546705,
+          "sha256": "b43fbcc162c576761ef09ad52112fd6b0bcbc278ab3fec4e03e999d4ff5ee090",
+          "episode": 388,
+          "zip_path": "388/Engineering-Mysteries-388-Abaca-Banana-Plant-to-Fibre-and-Paper.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-388-Abaca-Banana-Plant-to-Fibre-and-Paper.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-388-Captions.srt",
+          "role": "captions",
+          "size": 3009,
+          "sha256": "99cb03db50ba31437eb4e4c2d85d38c8bab6981ef27d3820644786a212e1c886",
+          "episode": 388,
+          "zip_path": "388/Engineering-Mysteries-388-Captions.srt",
+          "url": "media/388/Engineering-Mysteries-388-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-388-Credits.txt",
+          "role": "credits",
+          "size": 4260,
+          "sha256": "4a3bdede86d5ca9deb63fd2e6eee2623696f4d54bfb889c4781e16983efe3245",
+          "episode": 388,
+          "zip_path": "388/Engineering-Mysteries-388-Credits.txt",
+          "url": "media/388/Engineering-Mysteries-388-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-388-Narration.txt",
+          "role": "narration",
+          "size": 1774,
+          "sha256": "9f4c0aeea30818ca9d60a518a9f8f1e358742fb4a6b2059154f1bf5cc72bb663",
+          "episode": 388,
+          "zip_path": "388/Engineering-Mysteries-388-Narration.txt",
+          "url": "media/388/Engineering-Mysteries-388-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-388-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 730712,
+          "sha256": "3ec24a0c4d6ff17bfe0df07968fcda6b168ead42476dfe231a39510797e32c39",
+          "episode": 388,
+          "zip_path": "388/Engineering-Mysteries-388-Thumbnail.jpg",
+          "url": "media/388/Engineering-Mysteries-388-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-388-YouTube.txt",
+          "role": "youtube",
+          "size": 4058,
+          "sha256": "821309bb8dd4fcf0a2095406f9085d2bb64781688e56449a864f26ac55aad9f0",
+          "episode": 388,
+          "zip_path": "388/Engineering-Mysteries-388-YouTube.txt",
+          "url": "media/388/Engineering-Mysteries-388-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-38/releases/download/archive-v1/Engineering-Mysteries-388-Abaca-Banana-Plant-to-Fibre-and-Paper.mp4",
+      "sha256": "b43fbcc162c576761ef09ad52112fd6b0bcbc278ab3fec4e03e999d4ff5ee090",
+      "bytes": 29546705,
+      "thumbnail": "media/388/Engineering-Mysteries-388-Thumbnail.jpg"
+    }
+  ]
+}
